@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+    background: hsl(240, 3%, 19%);
+    color: white;
+}
+
+::selection {
+    background: #6366f1;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #27272a;
+    border-radius: 999px;
+}
